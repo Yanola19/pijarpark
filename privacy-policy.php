@@ -1,0 +1,452 @@
+<!DOCTYPE php>
+<!-- saved from url=(0064)http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php -->
+<php lang="en"><head><meta http-equiv="Content-Type" content="text/php; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Wana Wisata Pijar Park is a business focused php landing page template built with Bootstrap to help you create lead generation websites for companies and their services.">
+    <meta name="author" content="Inovatik">
+
+    <!-- OG Meta Tags to improve the way the post looks when you share the page on LinkedIn, Facebook, Google+ -->
+	<meta property="og:site_name" content=""> <!-- website name -->
+	<meta property="og:site" content=""> <!-- website link -->
+	<meta property="og:title" content=""> <!-- title shown in the actual shared post -->
+	<meta property="og:description" content=""> <!-- description shown in the actual shared post -->
+	<meta property="og:image" content=""> <!-- image link, make sure it's jpg -->
+	<meta property="og:url" content=""> <!-- where do you want your post to link to -->
+	<meta property="og:type" content="article">
+
+    <!-- Website Title -->
+    <title>Privacy Policy - Wana Wisata Pijar Park - Business php Landing Page Template</title>
+    
+    <!-- Styles -->
+    <link href="./privacy-policy_files/css" rel="stylesheet">
+    <link href="./privacy-policy_files/css(1)" rel="stylesheet">
+    <link href="./privacy-policy_files/bootstrap.css" rel="stylesheet">
+    <link href="./privacy-policy_files/fontawesome-all.css" rel="stylesheet">
+    <link href="./privacy-policy_files/swiper.css" rel="stylesheet">
+	<link href="./privacy-policy_files/magnific-popup.css" rel="stylesheet">
+    <link href="./privacy-policy_files/styles.css" rel="stylesheet">
+	
+	<!-- Favicon  -->
+    <link rel="icon" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/img/logo1.png">
+</head>
+<body data-spy="scroll" data-target=".fixed-top"><a href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/body" class="back-to-top page-scroll">Back to Top</a>
+    
+    <!-- Preloader -->
+	<div class="spinner-wrapper" style="display: none;">
+        <div class="spinner">
+            <div class="bounce1"></div>
+            <div class="bounce2"></div>
+            <div class="bounce3"></div>
+        </div>
+    </div>
+    <!-- end of preloader -->
+    
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
+        <!-- Text Logo - Use this if you don't have a graphic logo -->
+        <!-- <a class="navbar-brand logo-text page-scroll" href="index.php">Wana Wisata Pijar Park</a> -->
+
+        <!-- Image Logo -->
+        <a class="navbar-brand logo-image" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/index.php"><img src="./privacy-policy_files/logo.svg" alt="alternative"></a>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-awesome fas fa-bars"></span>
+            <span class="navbar-toggler-awesome fas fa-times"></span>
+        </button>
+        <!-- end of mobile menu toggle button -->
+
+        <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href="index.php">HOME <span class="sr-only"></span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href="aboutpijar.php">ABOUT US</a>
+                </li>
+
+                <!-- Dropdown Menu -->          
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle page-scroll" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">SERVICES</a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="resortpijar.php"><span class="item-text">RESORT</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="jeeppijar.php"><span class="item-text">JEEP ADVENTURE</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="waterpark.php"><span class="item-text">WATER PARK</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="cafeandresto.php"><span class="item-text">COFFEE, CAFE & RESTO</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="outbound.php"><span class="item-text">OUTBOUND</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="spotfotopijar.php"><span class="item-text">SPOT FOTO</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="playground.php"><span class="item-text">PLAYGROUND</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="gathering.php"><span class="item-text">GATHERING</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="berkuda.php"><span class="item-text">BERKUDA</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="atv.php"><span class="item-text">ATV and MINI TRAIL</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="camp.php"><span class="item-text">CAMPING</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                    </div>
+                </li>
+                <!-- end of dropdown menu -->
+
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href=" index.php #souvenir">SOUVENIR</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href=" index.php #events">EVENTS</a>
+                </li>
+
+                <!-- Dropdown Menu -->          
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle page-scroll" href="#about" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">ABOUT</a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="index.php #weather"><span class="item-text">WEATHER</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="terms-conditions.php"><span class="item-text">TERMS CONDITIONS</span></a>
+                        <div class="dropdown-items-divide-hr"></div>
+                        <a class="dropdown-item" href="privacy-policy.php"><span class="item-text">PRIVACY POLICY</span></a>
+                    </div>
+                </li>
+                <!-- end of dropdown menu -->
+
+                <li class="nav-item">
+                    <a class="nav-link page-scroll" href="index.php #contact">CONTACT</a>
+                </li>
+            </ul>
+            <span class="nav-item social-icons">
+                <span class="fa-stack">
+                    <a href="#your-link">
+                        <span class="hexagon"></span>
+                        <i class="fab fa-facebook-f fa-stack-1x"></i>
+                    </a>
+                </span>
+                <span class="fa-stack">
+                    <a href="#your-link">
+                        <span class="hexagon"></span>
+                        <i class="fab fa-twitter fa-stack-1x"></i>
+                    </a>
+                </span>
+            </span>
+        </div>
+    </nav> <!-- end of navbar -->
+    <!-- end of navbar -->
+
+
+    <!-- Header -->
+    <header id="header" class="ex-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h1>Privacy Policy</h1>
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </header> <!-- end of ex-header -->
+    <!-- end of header -->
+
+
+    <!-- Breadcrumbs -->
+    <div class="ex-basic-1">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumbs">
+                        <a href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/index.php">Home</a><i class="fa fa-angle-double-right"></i><span>Privacy Policy</span>
+                    </div> <!-- end of breadcrumbs -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of ex-basic-1 -->
+    <!-- end of breadcrumbs -->
+
+
+    <!-- Privacy Content -->
+    <div class="ex-basic-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="text-container">
+                        <h3>Private Data We Receive And Collect</h3>
+                        <p>Wana Wisata Pijar Park also automatically collects and receives certain information from your computer or mobile device, including the activities you perform on our Website, the Platforms, and the Applications, the type of hardware and software you are using (for example, your operating system or browser), and information obtained from cookies. For example, each time you visit the Website or otherwise use the Services, we automatically collect your IP address, browser and device type, access times, the web page from which you came, the regions from which you navigate the web page, and the web page(s) you access (as applicable).</p>
+                        <p>When you first register for a Wana Wisata Pijar Park account, and when you use the Services, we collect some <a class="green" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php#your-link">Personal Information</a> about you such as:</p>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled li-space-lg indent">
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">The geographic area where you use your computer and mobile devices</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Your full name, username, and email address and other contact details</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">A unique Wana Wisata Pijar Park user ID (an alphanumeric string) which is assigned to you upon registration</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Other optional information as part of your account profile</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Your IP Address and, when applicable, timestamp related to your consent and confirmation of consent</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Other information submitted by you or your organizational representatives via various methods</div>
+                                    </li>
+                                </ul>
+                            </div> <!-- end of col -->
+
+                            <div class="col-md-6">
+                                <ul class="list-unstyled li-space-lg indent">
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Your billing address and any necessary other information to complete any financial transaction, and when making purchases through the Services, we may also collect your credit card or PayPal information</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">User generated content (such as messages, posts, comments, pages, profiles, images, feeds or communications exchanged on the Supported Platforms)</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Images or other files that you may publish via our Services</div>
+                                    </li>
+                                    <li class="media">
+                                        <i class="fas fa-square"></i>
+                                        <div class="media-body">Information (such as messages, posts, comments, pages, profiles, images) we may receive relating to communications you send us, such as queries or comments concerning</div>
+                                    </li>
+                                </ul>
+                            </div> <!-- end of col -->
+                        </div> <!-- end of row -->
+                    </div> <!-- end of text-container-->
+                    
+                    <div class="text-container">
+                        <h3>How We Use Wana Wisata Pijar Park Landing Page Data</h3>
+                        <p>Wana Wisata Pijar Park SaaS Landing Page Template uses visitors' data for the following general purposes:</p>
+                        <ol class="li-space-lg">
+                            <li>To identify you when you login to your account</li>
+                            <li>To enable us to operate the Services and provide them to you</li>
+                            <li>To verify your transactions and for purchase confirmation, billing, security, and authentication (including security tokens for communication with installed)</li>
+                            <li>To analyze the Website or the other Services and information about our visitors and users, including research into our user demographics and user behaviour in order to improve our content and Services</li>
+                            <li>To contact you about your account and provide customer service support, including responding to your comments and questions</li>
+                            <li>To share aggregate (non-identifiable) statistics about users of the Services to prospective advertisers and partners</li>
+                            <li>To keep you informed about the Services, features, surveys, newsletters, offers, surveys, newsletters, offers, contests and events we think you may find useful or which you have requested from us</li>
+                            <li>To sell or market Wana Wisata Pijar Park Landing Page products and services to you</li>
+                            <li>To better understand your needs and the needs of users in the aggregate, diagnose problems, analyze trends, improve the features and usability of the Services, and better understand and market to our customers and users</li>
+                            <li>To keep the Services safe and secure</li>
+                            <li>We also use non-identifiable information gathered for statistical purposes to keep track of the number of visits to the Services with a view to introducing improvements and improving usability of the Services. We may share this type of statistical data so that our partners also understand how often people use the Services, so that they, too, may provide you with an optimal experience.</li>
+                        </ol>
+                    </div> <!-- end of text-container -->
+
+                    <div class="text-container">
+                        <h3>Customer Content We Process For Customers</h3>
+                        <p>Wana Wisata Pijar Park is a php landing page template tool. By its nature, Services enable our customers to promote their products and services integrate with hundreds of business applications that they already use, all in one place.</p>
+                        <p>Services help our customers promote their products and services, marketing and advertising; engaging audiences; scheduling and publishing messages; and analyze the results.</p>
+                    </div> <!-- end of text container -->
+
+                    <div class="text-container">
+                        <h3>Consent Of Using Wana Wisata Pijar Park Landing Page</h3>
+					    <p class="mb-5">By using any of the Services, or submitting or collecting any Personal Information via the Services, you consent to the collection, transfer, storage disclosure, and use of your Personal Information in the manner set out in this Privacy Policy. If you do not consent to the use of your Personal Information in these ways, please stop using the Services.</p>
+                    </div> <!-- end of text-container -->
+                                       
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="text-container last">
+                                <h3>Inquire What Data We Have</h3>
+                                <p>Wana Wisata Pijar Park Landing Page uses tracking technology on the landing page, in the Applications, and in the Platforms, including mobile application identifiers and a unique Wana Wisata Pijar Park user ID to help us recognize you across different Services, to monitor usage and web traffic routing for the Services, and to customize and improve the Services.</p>
+                                <p> By visiting Wana Wisata Pijar Park or using the Services you agree to the use of cookies in your browser and php-based emails. Cookies are small text files placed on your device when you visit a website. By using any of the Services, or submitting or collecting any Personal Information via the Services, you consent and use of your <a class="green" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php#your-link">Personal Information</a></p>
+                            </div> <!-- end of text container -->
+                        </div> <!-- end of col-->
+                        <div class="col-md-6">
+
+                            <!-- Privacy Form -->
+                            <!-- Contact Form -->
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" class="form-control-input" id="cname" name="name" required>
+                                    <label class="label-control" for="cname">Name</label>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" class="form-control-input" id="cemail" name="email" required>
+                                    <label class="label-control" for="cemail">Email</label>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control-textarea" id="cmessage" name="message" required></textarea>
+                                    <label class="label-control" for="cmessage">Your message</label>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="cterms" value="Agreed-to-Terms" required>
+                                    I agree with Aria's stated <a href="privacy-policy.php">Privacy Policy</a> and 
+                                    <a href="terms-conditions.php">Terms & Conditions</a> 
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit" id="sendButton" class="form-control-submit-button">SUBMIT MESSAGE</button>
+                                </div>
+                                <div class="form-message">
+                                    <div id="cmsgSubmit" class="h3 text-center hidden"></div>
+                                </div>
+                            </form>
+                            
+                            <script>
+                            document.getElementById("contactForm").addEventListener("submit", function (event) {
+                                event.preventDefault(); // Mencegah pengiriman form bawaan
+                            
+                                const name = document.getElementById("cname").value;
+                                const email = document.getElementById("cemail").value;
+                                const message = document.getElementById("cmessage").value;
+                            
+                                if (!name || !email || !message) {
+                                    alert("Please fill in all fields before sending.");
+                                    return;
+                                }
+                            
+                                // Ganti dengan email tujuan
+                                const recipientEmail = "pijarpark@gmail.com";
+                            
+                                const mailtoURL = `mailto:${recipientEmail}?subject=New Message from ${encodeURIComponent(name)}&body=Name: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AMessage: ${encodeURIComponent(message)}`;
+                            
+                                window.location.href = mailtoURL;
+                            });
+                            </script>                
+                            <!-- end of contact form -->
+
+
+                            </div> <!-- end of col -->
+                        </div> <!-- end of row -->
+                    </div> <!-- end of container -->
+                </div> <!-- end of form-2 -->
+                <!-- end of contact -->
+
+                            <!-- end of privacy form -->
+
+                        </div> <!-- end of col--> 
+                    </div> <!-- end of row -->
+                    <a class="btn-outline-reg back" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/index.php">BACK</a>
+                </div> <!-- end of col-->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of ex-basic-2 -->
+    <!-- end of privacy content -->
+
+
+    <!-- Breadcrumbs -->
+    <div class="ex-basic-1">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumbs">
+                        <a href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/index.php">Home</a><i class="fa fa-angle-double-right"></i><span>Privacy Policy</span>
+                    </div> <!-- end of breadcrumbs -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of ex-basic-1 -->
+    <!-- end of breadcrumbs -->
+
+    
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="text-container about">
+                        <h4>Few Words About Wana Wisata Pijar Park</h4>
+                        <p class="white">We're passionate about creating the best mobile apps for personal develop passionate about creating the best mobile apps for. Personal develop passionate about creating the best mobile apps.</p>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+                <div class="col-md-2">
+                    <div class="text-container">
+                        <h4>Links</h4>
+                        <ul class="list-unstyled li-space-lg white">
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php#your-link">startupguide.com</a>
+                            </li>
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/terms-conditions.php">Terms &amp; Conditions</a>
+                            </li>
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php">Privacy Policy</a>
+                            </li>
+                        </ul>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+                <div class="col-md-2">
+                    <div class="text-container">
+                        <h4>Tools</h4>
+                        <ul class="list-unstyled li-space-lg">
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php#your-link">startupguide.com</a>
+                            </li>
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/terms-conditions.php">Terms &amp; Conditions</a>
+                            </li>
+                            <li class="media">
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php">Privacy Policy</a>
+                            </li>
+                        </ul>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+                <div class="col-md-2">
+                    <div class="text-container">
+                        <h4>Partners</h4>
+                        <ul class="list-unstyled li-space-lg">
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php">startupguide.com</a>
+                            </li>
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/terms-conditions.php">Terms &amp; Conditions</a>
+                            </li>
+                            <li>
+                                <a class="white" href="http://localhost/WEB%20PIJAR%20PARK%20FIX/web/privacy-policy.php">Privacy Policy</a>
+                            </li>
+                        </ul>
+                    </div> <!-- end of text-container -->
+                </div> <!-- end of col -->
+            </div> <!-- end of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of footer -->  
+    <!-- end of footer -->
+
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <p class="p-small">Copyright © 2020 <a href="https://inovatik.com/">Template by Inovatik</a></p>
+                </div> <!-- end of col -->
+            </div> <!-- enf of row -->
+        </div> <!-- end of container -->
+    </div> <!-- end of copyright --> 
+    <!-- end of copyright -->
+
+    
+    <!-- Scripts -->
+    <script src="./privacy-policy_files/jquery.min.js.download"></script> <!-- jQuery for Bootstrap's JavaScript plugins -->
+    <script src="./privacy-policy_files/popper.min.js.download"></script> <!-- Popper tooltip library for Bootstrap -->
+    <script src="./privacy-policy_files/bootstrap.min.js.download"></script> <!-- Bootstrap framework -->
+    <script src="./privacy-policy_files/jquery.easing.min.js.download"></script> <!-- jQuery Easing for smooth scrolling between anchors -->
+    <script src="./privacy-policy_files/swiper.min.js.download"></script> <!-- Swiper for image and text sliders -->
+    <script src="./privacy-policy_files/jquery.magnific-popup.js.download"></script> <!-- Magnific Popup for lightboxes -->
+    <script src="./privacy-policy_files/morphext.min.js.download"></script> <!-- Morphtext rotating text in the header -->
+    <script src="./privacy-policy_files/isotope.pkgd.min.js.download"></script> <!-- Isotope for filter -->
+    <script src="./privacy-policy_files/validator.min.js.download"></script> <!-- Validator.js - Bootstrap plugin that validates forms -->
+    <script src="./privacy-policy_files/scripts.js.download"></script> <!-- Custom scripts -->
+
+</body></php>
